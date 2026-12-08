@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="INS Mozambique procurement notices from INS, UFSA and Concursos, automatically updated in one simple dashboard.">
+  <meta name="color-scheme" content="light">
+  <title>INS Tender Watch</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23087f75'/%3E%3Cpath d='M11 21l6 6 13-14' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="INS Tender Watch home">
+      <span class="brand-mark" aria-hidden="true">TW</span>
+      <span>INS <strong>Tender Watch</strong><small>MOZAMBIQUE</small></span>
+    </a>
+    <span class="public-label">Public procurement tracker</span>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">LESS SEARCHING. MORE OPPORTUNITY.</p>
+        <h1 id="page-title">Your next opportunity,<br>in one place.</h1>
+        <p class="hero-copy">Follow Instituto Nacional de Sa&uacute;de tenders and procurement documents across three sources.</p>
+        <p class="schedule"><span class="pulse" aria-hidden="true"></span> Sources checked hourly <span aria-hidden="true">&middot;</span> This page refreshes every minute</p>
+      </div>
+      <div class="update-panel">
+        <span class="panel-label">LAST DATA CHECK</span>
+        <strong id="updated-at">Loading&hellip;</strong>
+        <span id="health-summary">Connecting to the latest results</span>
+        <button id="refresh" class="refresh-button" type="button">Refresh results <span aria-hidden="true">&#8635;</span></button>
+      </div>
+    </section>
+
+    <div id="banner" class="banner" role="status" hidden></div>
+
+    <section class="stats" aria-label="Overview">
+      <div><span class="stat-label">Available notices</span><strong id="stat-total">&mdash;</strong><small>Tenders and procurement documents</small></div>
+      <div><span class="stat-label">Upcoming dates</span><strong id="stat-upcoming">&mdash;</strong><small>Deadlines or bid-opening dates</small></div>
+      <div><span class="stat-label">Sources responding</span><strong id="stat-sources">&mdash;</strong><small>INS &middot; UFSA &middot; Concursos</small></div>
+    </section>
+
+    <section class="listings" aria-labelledby="listings-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">OPPORTUNITIES BOARD</p><h2 id="listings-title">Latest notices</h2></div>
+        <p id="results-count" aria-live="polite">Loading notices&hellip;</p>
+      </div>
+      <div class="toolbar">
+        <label class="search"><span class="sr-only">Search title or tender reference</span><input id="search" type="search" placeholder="Search title, reference or keyword&hellip;" autocomplete="off"></label>
+        <label class="sort"><span class="sr-only">Sort notices</span><select id="sort"><option value="upcoming">Upcoming dates first</option><option value="newest">Newest published first</option><option value="title">Title A&ndash;Z</option></select></label>
+      </div>
+      <div class="filter-row">
+        <div class="source-filters" role="group" aria-label="Filter by source">
+          <button type="button" class="source-filter active" data-source="all" aria-pressed="true">All sources</button>
+          <button type="button" class="source-filter" data-source="INS" aria-pressed="false">INS <span id="count-INS">0</span></button>
+          <button type="button" class="source-filter" data-source="UFSA" aria-pressed="false">UFSA <span id="count-UFSA">0</span></button>
+          <button type="button" class="source-filter" data-source="Concursos" aria-pressed="false">Concursos <span id="count-Concursos">0</span></button>
+        </div>
+        <label class="past-toggle"><input id="show-past" type="checkbox"> Include past dates</label>
+      </div>
+      <div id="cards" class="cards" aria-busy="true"></div>
+      <div id="empty" class="empty-state" hidden><span aria-hidden="true">&#8981;</span><h3>No matching notices</h3><p>Try a different keyword, select another source, or include past dates.</p><button id="clear" type="button">Clear filters</button></div>
+    </section>
+
+    <section class="sources-section" aria-labelledby="sources-title">
+      <h2 id="sources-title">Connected sources</h2>
+      <div id="source-status" class="source-status"></div>
+    </section>
+    <aside class="notice">
+      <strong>Before you bid</strong>
+      <p>Always check the original documents. UFSA dates shown here are <strong>bid-opening dates</strong>, not confirmed submission deadlines. INS also publishes supporting files, clarifications and awards. Concursos&rsquo; public list only includes tenders closing soon.</p>
+    </aside>
+  </main>
+  <footer><span>INS Tender Watch</span><span>Independent tracker &middot; Not an official INS website &middot; Times shown in Mozambique time</span></footer>
+  <noscript><p class="banner">Enable JavaScript to load and refresh the notices.</p></noscript>
+</body>
+</html>
