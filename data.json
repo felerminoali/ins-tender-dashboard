@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T05:41:32+00:00",
+  "updated_at": "2026-12-09T20:53:00+00:00",
   "sources": [
     {
       "id": "INS",
       "url": "https://ins.gov.mz/publicacoes/anuncios/concurso-bens-servicos/",
       "available": true,
-      "last_success": "2026-12-09T05:41:25+00:00",
+      "last_success": "2026-12-09T20:52:53+00:00",
       "count": 5
     },
     {
       "id": "UFSA",
       "url": "https://www.ufsa.gov.mz/concursos.php",
       "available": true,
-      "last_success": "2026-12-09T05:41:31+00:00",
+      "last_success": "2026-12-09T20:52:59+00:00",
       "count": 26
     },
     {
       "id": "Concursos",
       "url": "https://www.concursos.co.mz/pt/concursos/",
       "available": true,
-      "last_success": "2026-12-09T05:41:23+00:00",
+      "last_success": "2026-12-09T20:52:52+00:00",
       "count": 0
     }
   ],
@@ -96,6 +96,20 @@
       "first_seen": null
     },
     {
+      "id": "7fe97adca9ebe0cb7f4fd78e9b4ea5cfac61a326b774724a23deb678c4357232",
+      "source": "UFSA",
+      "title": "SERVICO: CONTRATACAO DE SERVICOS PARA MANUTENCAO PREVENTIVA E CORRECTIVA DE IMPRESSORAS E UPS",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003051CLNR033COAG2026",
+      "details": "Reference: CR58A003051CLNR033COAG2026 | Published: 2026-11-19 | Opening: 2026-12-09 10H00 | Province: MAPUTO PROVINCIA",
+      "reference": "CR58A003051CLNR033COAG2026",
+      "published_date": "2026-11-19",
+      "event_at": "2026-12-09T10:00:00+02:00",
+      "event_label": "Bid opening",
+      "event_time_known": true,
+      "kind": "Tender listing",
+      "first_seen": null
+    },
+    {
       "id": "7a357772fcc2c32a648474272389d4958711795cd7be3a0d7e412b39ed29ec55",
       "source": "UFSA",
       "title": "BENS: AQUISICAO DE EQUIPAMENTO AUDIOVISUAL E ACESSORIOS",
@@ -138,20 +152,6 @@
       "first_seen": null
     },
     {
-      "id": "7fe97adca9ebe0cb7f4fd78e9b4ea5cfac61a326b774724a23deb678c4357232",
-      "source": "UFSA",
-      "title": "SERVICO: CONTRATACAO DE SERVICOS PARA MANUTENCAO PREVENTIVA E CORRECTIVA DE IMPRESSORAS E UPS",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003051CLNR033COAG2026",
-      "details": "Reference: CR58A003051CLNR033COAG2026 | Published: 2026-11-19 | Opening: 2026-12-09 10H00 | Province: MAPUTO PROVINCIA",
-      "reference": "CR58A003051CLNR033COAG2026",
-      "published_date": "2026-11-19",
-      "event_at": "2026-12-09T10:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
       "id": "b11cf48f1d2147d81fc3ba4e76979cf876d44058a4893bf89cd219531dbfab16",
       "source": "UFSA",
       "title": "SERVICO: CONTRATACAO DE SERVICOS DE LOCACAO DE ESPACO FISICO (CENTRO SOCIAL DO INS), FORNECIMENTO DE REFEICOES E PRESTACAO DE SERVICOS DE CATERING",
@@ -174,6 +174,20 @@
       "reference": "CR58A003051ADNº0039CoAg2026",
       "published_date": "2026-11-25",
       "event_at": "2026-12-10T13:00:00+02:00",
+      "event_label": "Bid opening",
+      "event_time_known": true,
+      "kind": "Tender listing",
+      "first_seen": null
+    },
+    {
+      "id": "5992dacc4068ccf10b182ca65d1351702213c843e5b7ba3e6b6a31de288a64b5",
+      "source": "UFSA",
+      "title": "SERVICOS DE CONSULTORIA: SERVICOS PARA ASSISTENCIA TECNICA A IMPLEMENTACAO E OPERACIONALIZACAO PROVINCIAL DO MANUAL NACIONAL DE INVESTIGACAO DE SURTOS",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A0003041NR00005COAGINS2026",
+      "details": "Reference: CR58A0003041NR00005COAGINS2026 | Published: 2026-11-24 | Opening: 2026-12-11 10H00 | Province: MAPUTO CIDADE",
+      "reference": "CR58A0003041NR00005COAGINS2026",
+      "published_date": "2026-11-24",
+      "event_at": "2026-12-11T10:00:00+02:00",
       "event_label": "Bid opening",
       "event_time_known": true,
       "kind": "Tender listing",
@@ -258,20 +272,6 @@
       "reference": "CR58A003051CP0008COAG2026",
       "published_date": "2026-11-19",
       "event_at": "2026-12-11T12:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
-      "id": "5992dacc4068ccf10b182ca65d1351702213c843e5b7ba3e6b6a31de288a64b5",
-      "source": "UFSA",
-      "title": "SERVICOS DE CONSULTORIA: SERVICOS PARA ASSISTENCIA TECNICA A IMPLEMENTACAO E OPERACIONALIZACAO PROVINCIAL DO MANUAL NACIONAL DE INVESTIGACAO DE SURTOS",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A0003041NR00005COAGINS2026",
-      "details": "Reference: CR58A0003041NR00005COAGINS2026 | Published: 2026-11-24 | Opening: 2026-12-11 10H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58A0003041NR00005COAGINS2026",
-      "published_date": "2026-11-24",
-      "event_at": "2026-12-11T10:00:00+02:00",
       "event_label": "Bid opening",
       "event_time_known": true,
       "kind": "Tender listing",
