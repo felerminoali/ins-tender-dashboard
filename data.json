@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T09:33:05+00:00",
+  "updated_at": "2026-12-11T03:24:36+00:00",
   "sources": [
     {
       "id": "INS",
       "url": "https://ins.gov.mz/publicacoes/anuncios/concurso-bens-servicos/",
       "available": true,
-      "last_success": "2026-12-10T09:33:00+00:00",
+      "last_success": "2026-12-11T03:24:29+00:00",
       "count": 5
     },
     {
       "id": "UFSA",
       "url": "https://www.ufsa.gov.mz/concursos.php",
       "available": true,
-      "last_success": "2026-12-10T09:33:04+00:00",
-      "count": 22
+      "last_success": "2026-12-11T03:24:35+00:00",
+      "count": 23
     },
     {
       "id": "Concursos",
       "url": "https://www.concursos.co.mz/pt/concursos/",
       "available": true,
-      "last_success": "2026-12-10T09:32:57+00:00",
+      "last_success": "2026-12-11T03:24:28+00:00",
       "count": 0
     }
   ],
@@ -96,6 +96,20 @@
       "first_seen": null
     },
     {
+      "id": "b11cf48f1d2147d81fc3ba4e76979cf876d44058a4893bf89cd219531dbfab16",
+      "source": "UFSA",
+      "title": "SERVICO: CONTRATACAO DE SERVICOS DE LOCACAO DE ESPACO FISICO (CENTRO SOCIAL DO INS), FORNECIMENTO DE REFEICOES E PRESTACAO DE SERVICOS DE CATERING",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041CP%2000202026",
+      "details": "Reference: CR58A003041CP 00202026 | Published: 2026-11-19 | Opening: 2026-12-10 10H00 | Province: MAPUTO CIDADE",
+      "reference": "CR58A003041CP 00202026",
+      "published_date": "2026-11-19",
+      "event_at": "2026-12-10T10:00:00+02:00",
+      "event_label": "Bid opening",
+      "event_time_known": true,
+      "kind": "Tender listing",
+      "first_seen": null
+    },
+    {
       "id": "9851720ed4f9f205435afed21577e10eafbd600c9ca2eb77c6f30d38b3628faf",
       "source": "UFSA",
       "title": "SERVICO: ARRENDAMENTO DE IMOVEIS",
@@ -110,14 +124,14 @@
       "first_seen": null
     },
     {
-      "id": "b11cf48f1d2147d81fc3ba4e76979cf876d44058a4893bf89cd219531dbfab16",
+      "id": "71383e0e5305be50d505ad82c774d24f9e79c4507011f5f529a57b7cd4bc37c0",
       "source": "UFSA",
-      "title": "SERVICO: CONTRATACAO DE SERVICOS DE LOCACAO DE ESPACO FISICO (CENTRO SOCIAL DO INS), FORNECIMENTO DE REFEICOES E PRESTACAO DE SERVICOS DE CATERING",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041CP%2000202026",
-      "details": "Reference: CR58A003041CP 00202026 | Published: 2026-11-19 | Opening: 2026-12-10 10H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58A003041CP 00202026",
-      "published_date": "2026-11-19",
-      "event_at": "2026-12-10T10:00:00+02:00",
+      "title": "CONSULTORIAS: CONTRATACAO DE CONSULTORIA OU PRESTACAO DE SERVICOS DE INTELIGENCIA ARTIFICIA",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A0003041SPSN%C2%B00007CoAg2026",
+      "details": "Reference: CR58A0003041SPSN°0007CoAg2026 | Published: 2026-11-27 | Opening: 2026-12-11 13H00 | Province: MAPUTO PROVINCIA",
+      "reference": "CR58A0003041SPSN°0007CoAg2026",
+      "published_date": "2026-11-27",
+      "event_at": "2026-12-11T13:00:00+02:00",
       "event_label": "Bid opening",
       "event_time_known": true,
       "kind": "Tender listing",
@@ -166,20 +180,6 @@
       "first_seen": null
     },
     {
-      "id": "66ac8ec95a39df38b5b4ae6e90aa9d0f24ebaf48086bb03f4b8f5b776a00889e",
-      "source": "UFSA",
-      "title": "CONSULTORIAS: CONTRATACAO DE CONSULTORIA OU PRESTACAO DE SERVICOS DE EPIDEMIOLOGIA E INTELIGENCIA ESTRATEGICA DO FETP",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A0003041SPS%20N%C2%B00006CoAg2026",
-      "details": "Reference: CR58A0003041SPS N°0006CoAg2026 | Published: 2026-11-27 | Opening: 2026-12-11 10H00 | Province: MAPUTO PROVINCIA",
-      "reference": "CR58A0003041SPS N°0006CoAg2026",
-      "published_date": "2026-11-27",
-      "event_at": "2026-12-11T10:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
       "id": "5992dacc4068ccf10b182ca65d1351702213c843e5b7ba3e6b6a31de288a64b5",
       "source": "UFSA",
       "title": "SERVICOS DE CONSULTORIA: SERVICOS PARA ASSISTENCIA TECNICA A IMPLEMENTACAO E OPERACIONALIZACAO PROVINCIAL DO MANUAL NACIONAL DE INVESTIGACAO DE SURTOS",
@@ -208,14 +208,14 @@
       "first_seen": null
     },
     {
-      "id": "71383e0e5305be50d505ad82c774d24f9e79c4507011f5f529a57b7cd4bc37c0",
+      "id": "66ac8ec95a39df38b5b4ae6e90aa9d0f24ebaf48086bb03f4b8f5b776a00889e",
       "source": "UFSA",
-      "title": "CONSULTORIAS: CONTRATACAO DE CONSULTORIA OU PRESTACAO DE SERVICOS DE INTELIGENCIA ARTIFICIA",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A0003041SPSN%C2%B00007CoAg2026",
-      "details": "Reference: CR58A0003041SPSN°0007CoAg2026 | Published: 2026-11-27 | Opening: 2026-12-11 13H00 | Province: MAPUTO PROVINCIA",
-      "reference": "CR58A0003041SPSN°0007CoAg2026",
+      "title": "CONSULTORIAS: CONTRATACAO DE CONSULTORIA OU PRESTACAO DE SERVICOS DE EPIDEMIOLOGIA E INTELIGENCIA ESTRATEGICA DO FETP",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A0003041SPS%20N%C2%B00006CoAg2026",
+      "details": "Reference: CR58A0003041SPS N°0006CoAg2026 | Published: 2026-11-27 | Opening: 2026-12-11 10H00 | Province: MAPUTO PROVINCIA",
+      "reference": "CR58A0003041SPS N°0006CoAg2026",
       "published_date": "2026-11-27",
-      "event_at": "2026-12-11T13:00:00+02:00",
+      "event_at": "2026-12-11T10:00:00+02:00",
       "event_label": "Bid opening",
       "event_time_known": true,
       "kind": "Tender listing",
@@ -348,20 +348,6 @@
       "first_seen": null
     },
     {
-      "id": "1839606f736c16de90a15363715add6223b1c0976a89a444bf2e7f7269f8a3dc",
-      "source": "UFSA",
-      "title": "BENS: FORNECIMENTO DE MATERIAL CLINICO, MEDICAMENTOS E CONSUMIVEIS DE LABORATORIO E DA FARMACIA",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58L007153%20CP14%20UGEA2026",
-      "details": "Reference: CR58L007153 CP14 UGEA2026 | Published: 2026-11-26 | Opening: 2026-12-18 10H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58L007153 CP14 UGEA2026",
-      "published_date": "2026-11-26",
-      "event_at": "2026-12-18T10:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
       "id": "7bf306ba4f81a4e4c3f0e0e3be10ca5e7dcbf72317020c2c1c03b80fe7f69c95",
       "source": "UFSA",
       "title": "BENS: AQUISICAO DE TONER",
@@ -369,6 +355,20 @@
       "details": "Reference: CR58A0003041CL0034CoAG2026 | Published: 2026-12-02 | Opening: 2026-12-18 10H00 | Province: MAPUTO PROVINCIA",
       "reference": "CR58A0003041CL0034CoAG2026",
       "published_date": "2026-12-02",
+      "event_at": "2026-12-18T10:00:00+02:00",
+      "event_label": "Bid opening",
+      "event_time_known": true,
+      "kind": "Tender listing",
+      "first_seen": null
+    },
+    {
+      "id": "1839606f736c16de90a15363715add6223b1c0976a89a444bf2e7f7269f8a3dc",
+      "source": "UFSA",
+      "title": "BENS: FORNECIMENTO DE MATERIAL CLINICO, MEDICAMENTOS E CONSUMIVEIS DE LABORATORIO E DA FARMACIA",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58L007153%20CP14%20UGEA2026",
+      "details": "Reference: CR58L007153 CP14 UGEA2026 | Published: 2026-11-26 | Opening: 2026-12-18 10H00 | Province: MAPUTO CIDADE",
+      "reference": "CR58L007153 CP14 UGEA2026",
+      "published_date": "2026-11-26",
       "event_at": "2026-12-18T10:00:00+02:00",
       "event_label": "Bid opening",
       "event_time_known": true,
@@ -388,6 +388,20 @@
       "event_time_known": true,
       "kind": "Tender listing",
       "first_seen": null
+    },
+    {
+      "id": "1d94419fb9794aff8ee981d7427495c4e0fa8029b2fd7e4c2732095707bc0975",
+      "source": "UFSA",
+      "title": "SERVICO: CONTRATACAO DE SERVICOS DE FORNECIMENTO DE COMBUSTIVEL E LUBRIFICANTES",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58L007153CL%20n%E2%81%B0%2017%20OGE%20E%20Fundos%20Externos%202026",
+      "details": "Reference: CR58L007153CL n⁰ 17 OGE E Fundos Externos 2026 | Published: 2026-12-10 | Opening: 2026-12-23 10H00 | Province: MAPUTO CIDADE",
+      "reference": "CR58L007153CL n⁰ 17 OGE E Fundos Externos 2026",
+      "published_date": "2026-12-10",
+      "event_at": "2026-12-23T10:00:00+02:00",
+      "event_label": "Bid opening",
+      "event_time_known": true,
+      "kind": "Tender listing",
+      "first_seen": "2026-12-11T03:24:36+00:00"
     },
     {
       "id": "d4d6e714ea8585c37a9f56c0709ed9e0e0bf27b99d4a0c04f6959a89de5b9d5e",
