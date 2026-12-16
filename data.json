@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T05:02:59+00:00",
+  "updated_at": "2026-12-16T01:08:04+00:00",
   "sources": [
     {
       "id": "INS",
       "url": "https://ins.gov.mz/publicacoes/anuncios/concurso-bens-servicos/",
       "available": true,
-      "last_success": "2026-12-15T05:02:53+00:00",
+      "last_success": "2026-12-16T01:07:59+00:00",
       "count": 5
     },
     {
       "id": "UFSA",
       "url": "https://www.ufsa.gov.mz/concursos.php",
       "available": true,
-      "last_success": "2026-12-15T05:02:58+00:00",
-      "count": 15
+      "last_success": "2026-12-16T01:08:04+00:00",
+      "count": 13
     },
     {
       "id": "Concursos",
       "url": "https://www.concursos.co.mz/pt/concursos/",
       "available": true,
-      "last_success": "2026-12-15T05:02:52+00:00",
+      "last_success": "2026-12-16T01:07:57+00:00",
       "count": 0
     }
   ],
@@ -96,48 +96,6 @@
       "first_seen": null
     },
     {
-      "id": "8e37d5029baf21418c188c130dc25233c439e385390b1b383d7b3db954df45c4",
-      "source": "UFSA",
-      "title": "SERVICO: CONTRATACAO DE SERVICOS DE MANUTENCAO PREVENTIVA E CORRECTIVA DE VIATURAS",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041/CL/N%C2%BA0037/CoAg/2026",
-      "details": "Reference: CR58A003041/CL/Nº0037/CoAg/2026 | Published: 2026-11-25 | Opening: 2026-12-14 13H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58A003041/CL/Nº0037/CoAg/2026",
-      "published_date": "2026-11-25",
-      "event_at": "2026-12-14T13:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
-      "id": "90df460fa18cea2812a4296ce12fa57571ffeb301f06668772da823817082537",
-      "source": "UFSA",
-      "title": "BENS: AQUISICAO DE MATERIAL DE ESCRITORIO",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041CPN%C2%B00015COAG2026",
-      "details": "Reference: CR58A003041CPN°0015COAG2026 | Published: 2026-11-23 | Opening: 2026-12-14 13H30 | Province: MAPUTO PROVINCIA",
-      "reference": "CR58A003041CPN°0015COAG2026",
-      "published_date": "2026-11-23",
-      "event_at": "2026-12-14T13:30:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
-      "id": "1cca4d556c46544c713b9da8e66841f20166fad41ddf244702a72a5f5005b7e7",
-      "source": "UFSA",
-      "title": "BENS: AQUISICAO DE REAGENTES E CONSUMIVEIS DO LABORATORIO",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041CL/0024GAVI2026",
-      "details": "Reference: CR58A003041CL/0024GAVI2026 | Published: 2026-12-02 | Opening: 2026-12-15 13H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58A003041CL/0024GAVI2026",
-      "published_date": "2026-12-02",
-      "event_at": "2026-12-15T13:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
       "id": "a16593d6a4952ff5574f7cea3160ce63bfcb13dfb89188342bf02f1db139a85e",
       "source": "UFSA",
       "title": "BENS E SERVICOS: CONTRATACAO DE SERVICOS DE SERIGRAFIA E GRAFICA",
@@ -160,6 +118,20 @@
       "reference": "58A003051CP0019CoAg2026.",
       "published_date": "2026-11-23",
       "event_at": "2026-12-15T11:00:00+02:00",
+      "event_label": "Bid opening",
+      "event_time_known": true,
+      "kind": "Tender listing",
+      "first_seen": null
+    },
+    {
+      "id": "1cca4d556c46544c713b9da8e66841f20166fad41ddf244702a72a5f5005b7e7",
+      "source": "UFSA",
+      "title": "BENS: AQUISICAO DE REAGENTES E CONSUMIVEIS DO LABORATORIO",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041CL/0024GAVI2026",
+      "details": "Reference: CR58A003041CL/0024GAVI2026 | Published: 2026-12-02 | Opening: 2026-12-15 13H00 | Province: MAPUTO CIDADE",
+      "reference": "CR58A003041CL/0024GAVI2026",
+      "published_date": "2026-12-02",
+      "event_at": "2026-12-15T13:00:00+02:00",
       "event_label": "Bid opening",
       "event_time_known": true,
       "kind": "Tender listing",
@@ -194,20 +166,6 @@
       "first_seen": null
     },
     {
-      "id": "a5c3f9c67d5ee9182d548cbba4f9bf7faeaaba3bbc902a233d3eedb871226316",
-      "source": "UFSA",
-      "title": "SERVICO: CONTRATACAO DE SERVICOS DE TRANSPORTE DE AMOSTRAS",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041CP/0010/CoAgINS/2026",
-      "details": "Reference: CR58A003041CP/0010/CoAgINS/2026 | Published: 2026-11-20 | Opening: 2026-12-17 13H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58A003041CP/0010/CoAgINS/2026",
-      "published_date": "2026-11-20",
-      "event_at": "2026-12-17T13:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
       "id": "1168d4790ee83fc6d7c21a7f563963aff4060af2fe1130ad1dedc92df73e6d3d",
       "source": "UFSA",
       "title": "BENS: AQUISICAO DE CONSUMIVEIS E REAGENTES DE LABORATORIO.",
@@ -222,14 +180,14 @@
       "first_seen": null
     },
     {
-      "id": "7bf306ba4f81a4e4c3f0e0e3be10ca5e7dcbf72317020c2c1c03b80fe7f69c95",
+      "id": "a5c3f9c67d5ee9182d548cbba4f9bf7faeaaba3bbc902a233d3eedb871226316",
       "source": "UFSA",
-      "title": "BENS: AQUISICAO DE TONER",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A0003041CL0034CoAG2026",
-      "details": "Reference: CR58A0003041CL0034CoAG2026 | Published: 2026-12-02 | Opening: 2026-12-18 10H00 | Province: MAPUTO PROVINCIA",
-      "reference": "CR58A0003041CL0034CoAG2026",
-      "published_date": "2026-12-02",
-      "event_at": "2026-12-18T10:00:00+02:00",
+      "title": "SERVICO: CONTRATACAO DE SERVICOS DE TRANSPORTE DE AMOSTRAS",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041CP/0010/CoAgINS/2026",
+      "details": "Reference: CR58A003041CP/0010/CoAgINS/2026 | Published: 2026-11-20 | Opening: 2026-12-17 13H00 | Province: MAPUTO CIDADE",
+      "reference": "CR58A003041CP/0010/CoAgINS/2026",
+      "published_date": "2026-11-20",
+      "event_at": "2026-12-17T13:00:00+02:00",
       "event_label": "Bid opening",
       "event_time_known": true,
       "kind": "Tender listing",
@@ -243,6 +201,20 @@
       "details": "Reference: CR58L007153 CP14 UGEA2026 | Published: 2026-11-26 | Opening: 2026-12-18 10H00 | Province: MAPUTO CIDADE",
       "reference": "CR58L007153 CP14 UGEA2026",
       "published_date": "2026-11-26",
+      "event_at": "2026-12-18T10:00:00+02:00",
+      "event_label": "Bid opening",
+      "event_time_known": true,
+      "kind": "Tender listing",
+      "first_seen": null
+    },
+    {
+      "id": "7bf306ba4f81a4e4c3f0e0e3be10ca5e7dcbf72317020c2c1c03b80fe7f69c95",
+      "source": "UFSA",
+      "title": "BENS: AQUISICAO DE TONER",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A0003041CL0034CoAG2026",
+      "details": "Reference: CR58A0003041CL0034CoAG2026 | Published: 2026-12-02 | Opening: 2026-12-18 10H00 | Province: MAPUTO PROVINCIA",
+      "reference": "CR58A0003041CL0034CoAG2026",
+      "published_date": "2026-12-02",
       "event_at": "2026-12-18T10:00:00+02:00",
       "event_label": "Bid opening",
       "event_time_known": true,
@@ -264,20 +236,6 @@
       "first_seen": null
     },
     {
-      "id": "d4d6e714ea8585c37a9f56c0709ed9e0e0bf27b99d4a0c04f6959a89de5b9d5e",
-      "source": "UFSA",
-      "title": "BENS: AQUISICAO DE EQUIPAMENTO INFORMATICO E MATERIAL AUDIOVISUAL",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58003051CP0021COAG2026",
-      "details": "Reference: CR58003051CP0021COAG2026 | Published: 2026-11-30 | Opening: 2026-12-23 10H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58003051CP0021COAG2026",
-      "published_date": "2026-11-30",
-      "event_at": "2026-12-23T10:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
       "id": "1d94419fb9794aff8ee981d7427495c4e0fa8029b2fd7e4c2732095707bc0975",
       "source": "UFSA",
       "title": "SERVICO: CONTRATACAO DE SERVICOS DE FORNECIMENTO DE COMBUSTIVEL E LUBRIFICANTES",
@@ -290,6 +248,20 @@
       "event_time_known": true,
       "kind": "Tender listing",
       "first_seen": "2026-12-11T03:24:36+00:00"
+    },
+    {
+      "id": "d4d6e714ea8585c37a9f56c0709ed9e0e0bf27b99d4a0c04f6959a89de5b9d5e",
+      "source": "UFSA",
+      "title": "BENS: AQUISICAO DE EQUIPAMENTO INFORMATICO E MATERIAL AUDIOVISUAL",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58003051CP0021COAG2026",
+      "details": "Reference: CR58003051CP0021COAG2026 | Published: 2026-11-30 | Opening: 2026-12-23 10H00 | Province: MAPUTO CIDADE",
+      "reference": "CR58003051CP0021COAG2026",
+      "published_date": "2026-11-30",
+      "event_at": "2026-12-23T10:00:00+02:00",
+      "event_label": "Bid opening",
+      "event_time_known": true,
+      "kind": "Tender listing",
+      "first_seen": null
     },
     {
       "id": "d8949e18dd5d661d8903a27c164f617531364c3b390702ff12357d96d88e36ec",
