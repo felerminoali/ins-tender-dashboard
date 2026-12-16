@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T01:08:04+00:00",
+  "updated_at": "2026-12-16T12:21:54+00:00",
   "sources": [
     {
       "id": "INS",
       "url": "https://ins.gov.mz/publicacoes/anuncios/concurso-bens-servicos/",
       "available": true,
-      "last_success": "2026-12-16T01:07:59+00:00",
+      "last_success": "2026-12-16T12:21:50+00:00",
       "count": 5
     },
     {
       "id": "UFSA",
       "url": "https://www.ufsa.gov.mz/concursos.php",
       "available": true,
-      "last_success": "2026-12-16T01:08:04+00:00",
-      "count": 13
+      "last_success": "2026-12-16T12:21:53+00:00",
+      "count": 10
     },
     {
       "id": "Concursos",
       "url": "https://www.concursos.co.mz/pt/concursos/",
       "available": true,
-      "last_success": "2026-12-16T01:07:57+00:00",
+      "last_success": "2026-12-16T12:21:49+00:00",
       "count": 0
     }
   ],
@@ -96,48 +96,6 @@
       "first_seen": null
     },
     {
-      "id": "a16593d6a4952ff5574f7cea3160ce63bfcb13dfb89188342bf02f1db139a85e",
-      "source": "UFSA",
-      "title": "BENS E SERVICOS: CONTRATACAO DE SERVICOS DE SERIGRAFIA E GRAFICA",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=58A003051CP009CoAg2026",
-      "details": "Reference: 58A003051CP009CoAg2026 | Published: 2026-11-23 | Opening: 2026-12-15 11H00 | Province: MAPUTO CIDADE",
-      "reference": "58A003051CP009CoAg2026",
-      "published_date": "2026-11-23",
-      "event_at": "2026-12-15T11:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
-      "id": "513506e574c6f1b45fe6092e20652644241ff4b299451757f71556ca7ff8e797",
-      "source": "UFSA",
-      "title": "BENS E SERVICOS: CONTRATACAO DE SERVICOS DE SERIGRAFIA E GRAFICA",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=58A003051CP0019CoAg2026.",
-      "details": "Reference: 58A003051CP0019CoAg2026. | Published: 2026-11-23 | Opening: 2026-12-15 11H00 | Province: MAPUTO CIDADE",
-      "reference": "58A003051CP0019CoAg2026.",
-      "published_date": "2026-11-23",
-      "event_at": "2026-12-15T11:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
-      "id": "1cca4d556c46544c713b9da8e66841f20166fad41ddf244702a72a5f5005b7e7",
-      "source": "UFSA",
-      "title": "BENS: AQUISICAO DE REAGENTES E CONSUMIVEIS DO LABORATORIO",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041CL/0024GAVI2026",
-      "details": "Reference: CR58A003041CL/0024GAVI2026 | Published: 2026-12-02 | Opening: 2026-12-15 13H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58A003041CL/0024GAVI2026",
-      "published_date": "2026-12-02",
-      "event_at": "2026-12-15T13:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
       "id": "531bbd014f75e711e08a94eae6109435f5953015476e65c3e534f89d288ff110",
       "source": "UFSA",
       "title": "SERVICOS DE CONSULTORIA: MENTORIA E ASSISTENCIA TECNICA NO FORTALECIMENTO DAS CAPACIDADES DE INVESTIGACAO EPIDEMIOLOGICA DE SURTOS A NIVEL PROVINCIAL E DISTRITAL",
@@ -152,20 +110,6 @@
       "first_seen": null
     },
     {
-      "id": "27b7aea2c9f9b9387e2aa15b601657ff91cbf3ff2c771a9c2088d92746ff0750",
-      "source": "UFSA",
-      "title": "SERVICO: CONTRATACAO DE SERVICOS DE EMISSAO DE PASSAGENS AEREAS NACIONAIS, INTERNACIONAIS E TRATAMENTO DE VISTOS.",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041/CP/N%C2%BA0011CoAg2026",
-      "details": "Reference: CR58A003041/CP/Nº0011CoAg2026 | Published: 2026-11-20 | Opening: 2026-12-17 09H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58A003041/CP/Nº0011CoAg2026",
-      "published_date": "2026-11-20",
-      "event_at": "2026-12-17T09:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
       "id": "1168d4790ee83fc6d7c21a7f563963aff4060af2fe1130ad1dedc92df73e6d3d",
       "source": "UFSA",
       "title": "BENS: AQUISICAO DE CONSUMIVEIS E REAGENTES DE LABORATORIO.",
@@ -174,6 +118,20 @@
       "reference": "CR58A003041CP0023CoAg2026.",
       "published_date": "2026-11-26",
       "event_at": "2026-12-17T11:00:00+02:00",
+      "event_label": "Bid opening",
+      "event_time_known": true,
+      "kind": "Tender listing",
+      "first_seen": null
+    },
+    {
+      "id": "27b7aea2c9f9b9387e2aa15b601657ff91cbf3ff2c771a9c2088d92746ff0750",
+      "source": "UFSA",
+      "title": "SERVICO: CONTRATACAO DE SERVICOS DE EMISSAO DE PASSAGENS AEREAS NACIONAIS, INTERNACIONAIS E TRATAMENTO DE VISTOS.",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041/CP/N%C2%BA0011CoAg2026",
+      "details": "Reference: CR58A003041/CP/Nº0011CoAg2026 | Published: 2026-11-20 | Opening: 2026-12-17 09H00 | Province: MAPUTO CIDADE",
+      "reference": "CR58A003041/CP/Nº0011CoAg2026",
+      "published_date": "2026-11-20",
+      "event_at": "2026-12-17T09:00:00+02:00",
       "event_label": "Bid opening",
       "event_time_known": true,
       "kind": "Tender listing",
