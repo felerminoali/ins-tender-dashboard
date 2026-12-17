@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T21:42:15+00:00",
+  "updated_at": "2026-12-17T02:22:11+00:00",
   "sources": [
     {
       "id": "INS",
       "url": "https://ins.gov.mz/publicacoes/anuncios/concurso-bens-servicos/",
       "available": true,
-      "last_success": "2026-12-16T21:42:07+00:00",
+      "last_success": "2026-12-17T02:22:05+00:00",
       "count": 5
     },
     {
       "id": "UFSA",
       "url": "https://www.ufsa.gov.mz/concursos.php",
-      "available": false,
-      "last_success": "2026-12-16T12:21:53+00:00",
+      "available": true,
+      "last_success": "2026-12-17T02:22:10+00:00",
       "count": 10
     },
     {
       "id": "Concursos",
       "url": "https://www.concursos.co.mz/pt/concursos/",
       "available": true,
-      "last_success": "2026-12-16T21:42:05+00:00",
+      "last_success": "2026-12-17T02:22:03+00:00",
       "count": 0
     }
   ],
@@ -110,20 +110,6 @@
       "first_seen": null
     },
     {
-      "id": "1168d4790ee83fc6d7c21a7f563963aff4060af2fe1130ad1dedc92df73e6d3d",
-      "source": "UFSA",
-      "title": "BENS: AQUISICAO DE CONSUMIVEIS E REAGENTES DE LABORATORIO.",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041CP0023CoAg2026.",
-      "details": "Reference: CR58A003041CP0023CoAg2026. | Published: 2026-11-26 | Opening: 2026-12-17 11H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58A003041CP0023CoAg2026.",
-      "published_date": "2026-11-26",
-      "event_at": "2026-12-17T11:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
       "id": "27b7aea2c9f9b9387e2aa15b601657ff91cbf3ff2c771a9c2088d92746ff0750",
       "source": "UFSA",
       "title": "SERVICO: CONTRATACAO DE SERVICOS DE EMISSAO DE PASSAGENS AEREAS NACIONAIS, INTERNACIONAIS E TRATAMENTO DE VISTOS.",
@@ -152,14 +138,14 @@
       "first_seen": null
     },
     {
-      "id": "1839606f736c16de90a15363715add6223b1c0976a89a444bf2e7f7269f8a3dc",
+      "id": "1168d4790ee83fc6d7c21a7f563963aff4060af2fe1130ad1dedc92df73e6d3d",
       "source": "UFSA",
-      "title": "BENS: FORNECIMENTO DE MATERIAL CLINICO, MEDICAMENTOS E CONSUMIVEIS DE LABORATORIO E DA FARMACIA",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58L007153%20CP14%20UGEA2026",
-      "details": "Reference: CR58L007153 CP14 UGEA2026 | Published: 2026-11-26 | Opening: 2026-12-18 10H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58L007153 CP14 UGEA2026",
+      "title": "BENS: AQUISICAO DE CONSUMIVEIS E REAGENTES DE LABORATORIO.",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041CP0023CoAg2026.",
+      "details": "Reference: CR58A003041CP0023CoAg2026. | Published: 2026-11-26 | Opening: 2026-12-17 11H00 | Province: MAPUTO CIDADE",
+      "reference": "CR58A003041CP0023CoAg2026.",
       "published_date": "2026-11-26",
-      "event_at": "2026-12-18T10:00:00+02:00",
+      "event_at": "2026-12-17T11:00:00+02:00",
       "event_label": "Bid opening",
       "event_time_known": true,
       "kind": "Tender listing",
@@ -173,6 +159,20 @@
       "details": "Reference: CR58A0003041CL0034CoAG2026 | Published: 2026-12-02 | Opening: 2026-12-18 10H00 | Province: MAPUTO PROVINCIA",
       "reference": "CR58A0003041CL0034CoAG2026",
       "published_date": "2026-12-02",
+      "event_at": "2026-12-18T10:00:00+02:00",
+      "event_label": "Bid opening",
+      "event_time_known": true,
+      "kind": "Tender listing",
+      "first_seen": null
+    },
+    {
+      "id": "1839606f736c16de90a15363715add6223b1c0976a89a444bf2e7f7269f8a3dc",
+      "source": "UFSA",
+      "title": "BENS: FORNECIMENTO DE MATERIAL CLINICO, MEDICAMENTOS E CONSUMIVEIS DE LABORATORIO E DA FARMACIA",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58L007153%20CP14%20UGEA2026",
+      "details": "Reference: CR58L007153 CP14 UGEA2026 | Published: 2026-11-26 | Opening: 2026-12-18 10H00 | Province: MAPUTO CIDADE",
+      "reference": "CR58L007153 CP14 UGEA2026",
+      "published_date": "2026-11-26",
       "event_at": "2026-12-18T10:00:00+02:00",
       "event_label": "Bid opening",
       "event_time_known": true,
@@ -194,20 +194,6 @@
       "first_seen": null
     },
     {
-      "id": "1d94419fb9794aff8ee981d7427495c4e0fa8029b2fd7e4c2732095707bc0975",
-      "source": "UFSA",
-      "title": "SERVICO: CONTRATACAO DE SERVICOS DE FORNECIMENTO DE COMBUSTIVEL E LUBRIFICANTES",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58L007153CL%20n%E2%81%B0%2017%20OGE%20E%20Fundos%20Externos%202026",
-      "details": "Reference: CR58L007153CL n⁰ 17 OGE E Fundos Externos 2026 | Published: 2026-12-10 | Opening: 2026-12-23 10H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58L007153CL n⁰ 17 OGE E Fundos Externos 2026",
-      "published_date": "2026-12-10",
-      "event_at": "2026-12-23T10:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": "2026-12-11T03:24:36+00:00"
-    },
-    {
       "id": "d4d6e714ea8585c37a9f56c0709ed9e0e0bf27b99d4a0c04f6959a89de5b9d5e",
       "source": "UFSA",
       "title": "BENS: AQUISICAO DE EQUIPAMENTO INFORMATICO E MATERIAL AUDIOVISUAL",
@@ -220,6 +206,20 @@
       "event_time_known": true,
       "kind": "Tender listing",
       "first_seen": null
+    },
+    {
+      "id": "1d94419fb9794aff8ee981d7427495c4e0fa8029b2fd7e4c2732095707bc0975",
+      "source": "UFSA",
+      "title": "SERVICO: CONTRATACAO DE SERVICOS DE FORNECIMENTO DE COMBUSTIVEL E LUBRIFICANTES",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58L007153CL%20n%E2%81%B0%2017%20OGE%20E%20Fundos%20Externos%202026",
+      "details": "Reference: CR58L007153CL n⁰ 17 OGE E Fundos Externos 2026 | Published: 2026-12-10 | Opening: 2026-12-23 10H00 | Province: MAPUTO CIDADE",
+      "reference": "CR58L007153CL n⁰ 17 OGE E Fundos Externos 2026",
+      "published_date": "2026-12-10",
+      "event_at": "2026-12-23T10:00:00+02:00",
+      "event_label": "Bid opening",
+      "event_time_known": true,
+      "kind": "Tender listing",
+      "first_seen": "2026-12-11T03:24:36+00:00"
     },
     {
       "id": "d8949e18dd5d661d8903a27c164f617531364c3b390702ff12357d96d88e36ec",
