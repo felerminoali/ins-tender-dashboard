@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T06:33:06+00:00",
+  "updated_at": "2026-12-18T13:50:02+00:00",
   "sources": [
     {
       "id": "INS",
       "url": "https://ins.gov.mz/publicacoes/anuncios/concurso-bens-servicos/",
       "available": true,
-      "last_success": "2026-12-18T06:32:58+00:00",
+      "last_success": "2026-12-18T13:49:54+00:00",
       "count": 5
     },
     {
       "id": "UFSA",
       "url": "https://www.ufsa.gov.mz/concursos.php",
       "available": true,
-      "last_success": "2026-12-18T06:33:05+00:00",
-      "count": 9
+      "last_success": "2026-12-18T13:50:01+00:00",
+      "count": 6
     },
     {
       "id": "Concursos",
       "url": "https://www.concursos.co.mz/pt/concursos/",
       "available": true,
-      "last_success": "2026-12-18T06:32:57+00:00",
+      "last_success": "2026-12-18T13:49:52+00:00",
       "count": 0
     }
   ],
@@ -93,48 +93,6 @@
       "event_label": null,
       "event_time_known": false,
       "kind": "Document",
-      "first_seen": null
-    },
-    {
-      "id": "1168d4790ee83fc6d7c21a7f563963aff4060af2fe1130ad1dedc92df73e6d3d",
-      "source": "UFSA",
-      "title": "BENS: AQUISICAO DE CONSUMIVEIS E REAGENTES DE LABORATORIO.",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041CP0023CoAg2026.",
-      "details": "Reference: CR58A003041CP0023CoAg2026. | Published: 2026-11-26 | Opening: 2026-12-17 11H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58A003041CP0023CoAg2026.",
-      "published_date": "2026-11-26",
-      "event_at": "2026-12-17T11:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
-      "id": "27b7aea2c9f9b9387e2aa15b601657ff91cbf3ff2c771a9c2088d92746ff0750",
-      "source": "UFSA",
-      "title": "SERVICO: CONTRATACAO DE SERVICOS DE EMISSAO DE PASSAGENS AEREAS NACIONAIS, INTERNACIONAIS E TRATAMENTO DE VISTOS.",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041/CP/N%C2%BA0011CoAg2026",
-      "details": "Reference: CR58A003041/CP/Nº0011CoAg2026 | Published: 2026-11-20 | Opening: 2026-12-17 09H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58A003041/CP/Nº0011CoAg2026",
-      "published_date": "2026-11-20",
-      "event_at": "2026-12-17T09:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": null
-    },
-    {
-      "id": "a5c3f9c67d5ee9182d548cbba4f9bf7faeaaba3bbc902a233d3eedb871226316",
-      "source": "UFSA",
-      "title": "SERVICO: CONTRATACAO DE SERVICOS DE TRANSPORTE DE AMOSTRAS",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003041CP/0010/CoAgINS/2026",
-      "details": "Reference: CR58A003041CP/0010/CoAgINS/2026 | Published: 2026-11-20 | Opening: 2026-12-17 13H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58A003041CP/0010/CoAgINS/2026",
-      "published_date": "2026-11-20",
-      "event_at": "2026-12-17T13:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
       "first_seen": null
     },
     {
