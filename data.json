@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T08:51:59+00:00",
+  "updated_at": "2026-12-23T16:36:03+00:00",
   "sources": [
     {
       "id": "INS",
       "url": "https://ins.gov.mz/publicacoes/anuncios/concurso-bens-servicos/",
       "available": true,
-      "last_success": "2026-12-23T08:51:55+00:00",
+      "last_success": "2026-12-23T16:35:53+00:00",
       "count": 5
     },
     {
       "id": "UFSA",
       "url": "https://www.ufsa.gov.mz/concursos.php",
       "available": true,
-      "last_success": "2026-12-23T08:51:58+00:00",
-      "count": 3
+      "last_success": "2026-12-23T16:36:02+00:00",
+      "count": 5
     },
     {
       "id": "Concursos",
       "url": "https://www.concursos.co.mz/pt/concursos/",
       "available": true,
-      "last_success": "2026-12-23T08:51:53+00:00",
+      "last_success": "2026-12-23T16:35:51+00:00",
       "count": 0
     }
   ],
@@ -136,6 +136,34 @@
       "event_time_known": true,
       "kind": "Tender listing",
       "first_seen": "2026-12-12T11:02:54+00:00"
+    },
+    {
+      "id": "499b6571d87a7a5db00b6ddb4234e4af094a739001ba9766589836dd6c77caf8",
+      "source": "UFSA",
+      "title": "SERVICO: ARRENDAMENTO DE IMOVEIS",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58A003051AD0039CoAg2026",
+      "details": "Reference: CR58A003051AD0039CoAg2026 | Published: 2026-12-16 | Opening: 2027-01-08 13H00 | Province: MAPUTO PROVINCIA",
+      "reference": "CR58A003051AD0039CoAg2026",
+      "published_date": "2026-12-16",
+      "event_at": "2027-01-08T13:00:00+02:00",
+      "event_label": "Bid opening",
+      "event_time_known": true,
+      "kind": "Tender listing",
+      "first_seen": "2026-12-23T16:36:03+00:00"
+    },
+    {
+      "id": "b683ffbdc5d64615e987c69050c540696bfc5ccb8ef6647701e21b20106a4a7f",
+      "source": "UFSA",
+      "title": "BENS E SERVICOS: SERVICOS DE MANUTENCAO PREVENTIVA E CORRECTIVA DE EQUIPAMENTOS DE LABORATORIO",
+      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=%20CR58A003041/CP/0025/CoAg/2026",
+      "details": "Reference: CR58A003041/CP/0025/CoAg/2026 | Published: 2026-12-23 | Opening: 2027-01-14 10H00 | Province: MAPUTO PROVINCIA",
+      "reference": "CR58A003041/CP/0025/CoAg/2026",
+      "published_date": "2026-12-23",
+      "event_at": "2027-01-14T10:00:00+02:00",
+      "event_label": "Bid opening",
+      "event_time_known": true,
+      "kind": "Tender listing",
+      "first_seen": "2026-12-23T16:36:03+00:00"
     }
   ]
 }
