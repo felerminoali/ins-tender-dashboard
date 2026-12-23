@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T02:17:22+00:00",
+  "updated_at": "2026-12-23T08:51:59+00:00",
   "sources": [
     {
       "id": "INS",
       "url": "https://ins.gov.mz/publicacoes/anuncios/concurso-bens-servicos/",
       "available": true,
-      "last_success": "2026-12-23T02:17:16+00:00",
+      "last_success": "2026-12-23T08:51:55+00:00",
       "count": 5
     },
     {
       "id": "UFSA",
       "url": "https://www.ufsa.gov.mz/concursos.php",
       "available": true,
-      "last_success": "2026-12-23T02:17:21+00:00",
+      "last_success": "2026-12-23T08:51:58+00:00",
       "count": 3
     },
     {
       "id": "Concursos",
       "url": "https://www.concursos.co.mz/pt/concursos/",
       "available": true,
-      "last_success": "2026-12-23T02:17:14+00:00",
+      "last_success": "2026-12-23T08:51:53+00:00",
       "count": 0
     }
   ],
