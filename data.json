@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T01:51:06+00:00",
+  "updated_at": "2026-12-29T09:29:57+00:00",
   "sources": [
     {
       "id": "INS",
       "url": "https://ins.gov.mz/publicacoes/anuncios/concurso-bens-servicos/",
       "available": true,
-      "last_success": "2026-12-29T01:51:01+00:00",
+      "last_success": "2026-12-29T09:29:52+00:00",
       "count": 5
     },
     {
       "id": "UFSA",
       "url": "https://www.ufsa.gov.mz/concursos.php",
       "available": true,
-      "last_success": "2026-12-29T01:51:05+00:00",
-      "count": 3
+      "last_success": "2026-12-29T09:29:56+00:00",
+      "count": 2
     },
     {
       "id": "Concursos",
       "url": "https://www.concursos.co.mz/pt/concursos/",
       "available": true,
-      "last_success": "2026-12-29T01:50:59+00:00",
+      "last_success": "2026-12-29T09:29:50+00:00",
       "count": 0
     }
   ],
@@ -94,20 +94,6 @@
       "event_time_known": false,
       "kind": "Document",
       "first_seen": null
-    },
-    {
-      "id": "d8949e18dd5d661d8903a27c164f617531364c3b390702ff12357d96d88e36ec",
-      "source": "UFSA",
-      "title": "BENS: CONTRATACAO PARA FORNECIMENTO DE MATERIAL DE ESCRITORIO",
-      "url": "https://www.ufsa.gov.mz/concurso_detalhes.php?referencia=CR58L007153CL16FUNDOSEXTERNOSUGEA2026",
-      "details": "Reference: CR58L007153CL16FUNDOSEXTERNOSUGEA2026 | Published: 2026-12-11 | Opening: 2026-12-28 10H00 | Province: MAPUTO CIDADE",
-      "reference": "CR58L007153CL16FUNDOSEXTERNOSUGEA2026",
-      "published_date": "2026-12-11",
-      "event_at": "2026-12-28T10:00:00+02:00",
-      "event_label": "Bid opening",
-      "event_time_known": true,
-      "kind": "Tender listing",
-      "first_seen": "2026-12-12T11:02:54+00:00"
     },
     {
       "id": "499b6571d87a7a5db00b6ddb4234e4af094a739001ba9766589836dd6c77caf8",
